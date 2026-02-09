@@ -11,3 +11,30 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+.dropdown {
+  position: relative;
+  width: 250px;
+  margin: 20px auto;
+}
+
+.dropdown input {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+}
+
+.dropdown-list {
+  background: white;
+  max-height: 150px;
+  overflow-y: auto;
+  border: 1px solid #ccc;
+}
+
+.dropdown-item {
+  padding: 10px;
+  cursor: pointer;
+}
+
+.dropdown-item:hover {
+  background-color: #e3f2fd;
+}
